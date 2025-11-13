@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "New HR Policies 2025",
+    "message": "The HR department has rolled out updated leave and remote work policies. Please review the document on the HR portal.",
+    "category": "HR Update",
+    "date": "2025-11-12",
+    "important": true
+  },
+  {
+    "id": 2,
+    "title": "System Maintenance Notice",
+    "message": "Scheduled maintenance will take place on November 15th from 1 AM to 3 AM. Please save your work and log out beforehand.",
+    "category": "IT Alert",
+    "date": "2025-11-10",
+    "important": false
+  },
+  {
+    "id": 3,
+    "title": "Annual Tech Meet 2025",
+    "message": "Join us for our Annual Tech Meet on November 20th at the auditorium. RSVP by November 16th.",
+    "category": "Event",
+    "date": "2025-11-08",
+    "important": true
+  },
+  {
+    "id": 4,
+    "title": "Cafeteria Renovation",
+    "message": "Our cafeteria will be closed for renovation from November 18th to November 25th. We appreciate your patience.",
+    "category": "Facility Update",
+    "date": "2025-11-09",
+    "important": false
+  },
+  {
+    "id": 5,
+    "title": "Employee Recognition Program",
+    "message": "We are proud to announce the new Employee Recognition Program. Nominate your colleagues for their outstanding performance!",
+    "category": "Announcement",
+    "date": "2025-11-07",
+    "important": false
+  }
+]
